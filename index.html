@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ana Luz Lash Designer · Extensão de cílios em Varginha</title>
+<meta name="description" content="Extensão de cílios personalizada em Varginha-MG. Olhar elegante, natural e feito pra você. Agende pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d1517;--rose:#c98f8a;--rose-d:#a86e69;--nude:#f6ece6;--cream:#fbf7f4;--gold:#b89262;--muted:#6f5f60}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Montserrat,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.1}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.eyebrow{font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;text-decoration:none;padding:16px 30px;border-radius:999px;font-weight:500;font-size:.95rem;letter-spacing:.02em;transition:transform .2s,background .2s;box-shadow:0 10px 30px -12px rgba(29,21,23,.5)}
+.btn:hover{transform:translateY(-2px);background:var(--rose-d)}
+.btn.light{background:#fff;color:var(--ink)}
+.btn svg{width:20px;height:20px}
+/* nav */
+nav{position:fixed;inset:0 0 auto 0;z-index:20;background:rgba(251,247,244,.85);backdrop-filter:blur(10px);border-bottom:1px solid rgba(201,143,138,.18)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{font-family:"Cormorant Garamond",serif;font-size:1.55rem;font-weight:600;color:var(--ink);text-decoration:none}
+.logo span{color:var(--rose)}
+nav a.mini{font-size:.82rem;color:var(--ink);text-decoration:none;border:1px solid var(--ink);padding:8px 18px;border-radius:999px}
+/* hero */
+.hero{padding:110px 0 70px;background:linear-gradient(180deg,var(--nude),var(--cream))}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.6rem,6vw,4.6rem);margin:16px 0 20px}
+.nw{white-space:nowrap}.hy{font-family:Georgia,serif;font-weight:400;position:relative;top:-.04em}
+.hero h1 em{font-style:italic;color:var(--rose-d)}
+.hero p.lead{font-size:1.08rem;color:var(--muted);max-width:30em;margin-bottom:30px}
+.hero .proof{display:flex;gap:22px;margin-top:34px;flex-wrap:wrap}
+.proof b{font-family:"Cormorant Garamond",serif;font-size:1.9rem;display:block;line-height:1}
+.proof small{font-size:.78rem;color:var(--muted)}
+.hero-img{position:relative}
+.hero-img img{border-radius:220px 220px 24px 24px;aspect-ratio:3/4;object-fit:cover;width:100%;box-shadow:0 30px 60px -30px rgba(29,21,23,.45)}
+.badge{position:absolute;left:-18px;bottom:40px;background:#fff;padding:14px 18px;border-radius:16px;box-shadow:0 18px 40px -18px rgba(0,0,0,.3);font-size:.82rem;max-width:210px}
+.badge b{display:block;font-family:"Cormorant Garamond",serif;font-size:1.15rem}
+/* sections */
+section{padding:90px 0}
+.center{text-align:center}
+.sec-title{font-size:clamp(2rem,4.4vw,3.1rem);margin:12px 0 14px}
+.sec-sub{color:var(--muted);max-width:38em;margin:0 auto}
+/* manifesto */
+.manifesto{background:var(--ink);color:#f3e9e4;text-align:center}
+.manifesto h2{font-size:clamp(1.9rem,4.6vw,3.3rem);font-weight:500;max-width:18em;margin:18px auto 0}
+.manifesto h2 em{color:var(--rose);font-style:italic}
+/* beneficios */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px}
+.card{background:#fff;border-radius:22px;padding:32px 28px;border:1px solid rgba(201,143,138,.2)}
+.card .ic{width:46px;height:46px;border-radius:50%;background:var(--nude);display:grid;place-items:center;color:var(--rose-d);font-size:1.3rem;margin-bottom:18px}
+.card h3{font-size:1.5rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.94rem}
+/* estilos */
+.estilos{background:var(--nude)}
+.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:46px}
+.chip{background:var(--cream);border-radius:20px;padding:26px 22px;text-align:left}
+.chip h3{font-size:1.45rem;margin-bottom:6px}
+.chip p{font-size:.88rem;color:var(--muted)}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:46px}
+.gal img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px;transition:transform .4s}
+.gal img:hover{transform:scale(1.02)}
+.gal .tall{grid-row:span 2;aspect-ratio:auto;height:100%}
+/* videos */
+.vids{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px}
+.vids video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:20px;background:#000}
+/* passos */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:50px;counter-reset:s}
+.step{position:relative;padding-top:58px}
+.step:before{counter-increment:s;content:"0" counter(s);position:absolute;top:0;left:0;font-family:"Cormorant Garamond",serif;font-size:3rem;color:var(--rose);line-height:1}
+.step h3{font-size:1.4rem;margin-bottom:6px}
+.step p{color:var(--muted);font-size:.94rem}
+/* depoimentos */
+.quotes{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:46px;text-align:left}
+.quote{position:relative;background:#fff;border-radius:22px;padding:34px 30px 28px;border:1px solid rgba(201,143,138,.2);box-shadow:0 20px 40px -30px rgba(29,21,23,.35)}
+.quote:before{content:"“";position:absolute;right:24px;top:-6px;font-family:"Cormorant Garamond",serif;font-size:6rem;line-height:1;color:var(--nude)}
+.quote p{position:relative;font-family:"Cormorant Garamond",serif;font-size:1.32rem;font-style:italic;line-height:1.4}
+.quote span{display:block;margin-top:16px;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--rose-d)}
+.prints{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:46px}
+.prints img{width:100%;aspect-ratio:3/4;object-fit:contain;background:#161616;border-radius:16px;cursor:zoom-in}
+[hidden]{display:none!important}
+.zoom{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.88);display:grid;place-items:center;padding:20px;cursor:zoom-out}
+.zoom img{max-width:100%;max-height:92vh;border-radius:12px}
+.stars{color:var(--gold);letter-spacing:3px;margin-bottom:10px}
+/* faq */
+.faq{max-width:760px;margin:40px auto 0}
+details{border-bottom:1px solid rgba(29,21,23,.12);padding:20px 0}
+summary{cursor:pointer;font-weight:500;list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--rose-d);font-size:1.3rem;line-height:1}
+details[open] summary:after{content:"–"}
+details p{color:var(--muted);margin-top:10px;font-size:.95rem}
+/* cta */
+.cta{background:linear-gradient(135deg,var(--rose-d),var(--rose));color:#fff;text-align:center;border-radius:32px;padding:70px 26px;margin:0 22px}
+.cta h2{font-size:clamp(2rem,5vw,3.4rem);max-width:15em;margin:14px auto 16px}
+.cta p{opacity:.9;max-width:32em;margin:0 auto 30px}
+.cta .eyebrow{color:#fff;opacity:.85}
+footer{padding:50px 0 110px;text-align:center;color:var(--muted);font-size:.85rem}
+footer a{color:var(--ink)}
+.float{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.4)}
+.float svg{width:30px;height:30px;fill:#fff}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
+.reveal.on{opacity:1;transform:none}
+@media (max-width:860px){
+  .hero{padding-top:92px}
+  .hero .wrap{grid-template-columns:1fr;gap:36px}
+  .hero-img{order:-1;max-width:420px;margin:0 auto}
+  .badge{left:8px}
+  .grid3,.steps,.quotes{grid-template-columns:1fr}
+  .chips{grid-template-columns:1fr 1fr}
+  .gal{grid-template-columns:1fr 1fr}
+  .prints{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-left:-22px;margin-right:-22px;padding:0 22px 6px}
+  .prints img{flex:0 0 82%;scroll-snap-align:center}
+  .gal .tall{grid-row:auto;grid-column:span 2;aspect-ratio:1/1}
+  .vids{grid-template-columns:1fr;max-width:360px;margin-left:auto;margin-right:auto}
+  section{padding:70px 0}
+}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="#">Ana Luz <span>Lash</span></a>
+  <a class="mini" data-wa href="#">Agendar</a>
+</div></nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Lash Designer · Varginha-MG</span>
+      <h1>Acorde pronta.<br><span class="nw">Olhe<span class="hy">-</span>se</span> e <em>se reconheça.</em></h1>
+      <p class="lead">Extensão de cílios feita sob medida pro formato do seu olho e pro seu estilo. Um olhar elegante, leve e natural, que valoriza a mulher que você já é.</p>
+      <a class="btn" data-wa href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.4 2.4 1.5.3.2.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.2 1.3Z"/></svg>Quero agendar meu horário</a>
+    </div>
+    <div class="hero-img reveal">
+      <img src="img/destaque.jpg" alt="Ana Luz, lash designer em Varginha" style="object-position:50% 25%">
+      <div class="badge"><b>Olhar que fala por você</b>Sem máscara, sem curvex, sem pressa de manhã.</div>
+    </div>
+  </div>
+</header>
+
+<section class="manifesto">
+  <div class="wrap reveal">
+    <span class="eyebrow">Mais do que cílios</span>
+    <h2>Quando você se sente bonita, você <em>entra diferente</em> em qualquer lugar. Autoestima não é vaidade — é <em>poder.</em></h2>
+  </div>
+</section>
+
+<section>
+  <div class="wrap center">
+    <span class="eyebrow reveal">Por que fazer</span>
+    <h2 class="sec-title reveal">Feito pra você ganhar tempo<br>e confiança</h2>
+    <div class="grid3">
+      <div class="card reveal"><div class="ic">✦</div><h3>Seu olhar, seu estilo</h3><p>Antes de começar, a gente analisa o formato do seu olho e conversa sobre o efeito que você quer. Nada de cílio “de fábrica”.</p></div>
+      <div class="card reveal"><div class="ic">☾</div><h3>Minutos a mais no dia</h3><p>Acorde com o olhar pronto. Diga adeus à máscara borrada e ao rímel que não sai no fim do dia.</p></div>
+      <div class="card reveal"><div class="ic">♡</div><h3>Cuidado com seus fios</h3><p>Aplicação fio a fio, com materiais de qualidade e técnica que respeita seus cílios naturais.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="estilos">
+  <div class="wrap center">
+    <span class="eyebrow reveal">Escolha o seu efeito</span>
+    <h2 class="sec-title reveal">Do natural ao marcante</h2>
+    <p class="sec-sub reveal">Cada mulher tem um olhar. Esses são alguns dos estilos que mais saem por aqui — e a gente ajusta tudo pra você.</p>
+    <div class="chips">
+      <div class="chip reveal"><h3>Brasileiro</h3><p>Volume leve e cheio, com aquele efeito de cílio natural turbinado.</p></div>
+      <div class="chip reveal"><h3>Fox Eyes</h3><p>Alongado no canto externo. Olhar sensual, levantado e poderoso.</p></div>
+      <div class="chip reveal"><h3>Brown</h3><p>Fios marrons para um resultado suave e delicado, perfeito pro dia a dia.</p></div>
+      <div class="chip reveal"><h3>Egípcio</h3><p>Volume com pontas definidas. Marcante, sofisticado, impossível não notar.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap center">
+    <span class="eyebrow reveal">Resultados reais</span>
+    <h2 class="sec-title reveal">Clientes que saíram<br>se sentindo incríveis</h2>
+    <div class="gal">
+      <img class="reveal" src="img/olhar-close.jpg" alt="Close de extensão de cílios">
+      <img class="reveal" src="img/cliente-5.jpg" alt="Cliente com extensão de cílios">
+      <img class="reveal" src="img/cliente-4.jpg" alt="Cliente com extensão de cílios">
+      <img class="reveal" src="img/cliente-1.jpg" alt="Cliente com extensão de cílios">
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap center">
+    <span class="eyebrow reveal">Por trás do olhar</span>
+    <h2 class="sec-title reveal">Veja o trabalho de perto</h2>
+    <div class="vids">
+      <video class="reveal" src="video/video-1.mp4" poster="video/video-1.jpg" muted loop playsinline preload="none" controls></video>
+      <video class="reveal" src="video/video-3.mp4" poster="video/video-3.jpg" muted loop playsinline preload="none" controls></video>
+      <video class="reveal" src="video/video-2.mp4" poster="video/video-2.jpg" muted loop playsinline preload="none" controls></video>
+    </div>
+  </div>
+</section>
+
+<section class="estilos">
+  <div class="wrap center">
+    <span class="eyebrow reveal">Como funciona</span>
+    <h2 class="sec-title reveal">Simples assim</h2>
+    <div class="steps" style="text-align:left">
+      <div class="step reveal"><h3>Chama no WhatsApp</h3><p>Me conta o que você imagina e escolhe o melhor dia e horário pra você.</p></div>
+      <div class="step reveal"><h3>Relaxa na maca</h3><p>Ambiente tranquilo, aplicação confortável. Muita cliente até cochila.</p></div>
+      <div class="step reveal"><h3>Se apaixona no espelho</h3><p>Você sai com o olhar pronto e as orientações pra manter tudo lindo por mais tempo.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="depo">
+  <div class="wrap center">
+    <span class="eyebrow reveal">Quem já fez</span>
+    <h2 class="sec-title reveal">O que elas dizem</h2>
+    <div class="prints reveal">
+      <img src="img/print-1.jpg" alt="Feedback de cliente no WhatsApp">
+      <img src="img/print-2.jpg" alt="Feedback de cliente no WhatsApp">
+      <img src="img/print-3.jpg" alt="Feedback de cliente no WhatsApp">
+      <img src="img/print-4.jpg" alt="Feedback de cliente no WhatsApp">
+    </div>
+    <a class="btn reveal" style="margin-top:40px" href="https://instagram.com/analuz.lash" target="_blank" rel="noopener">Mais feedbacks no @analuz.lash</a>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap center">
+    <span class="eyebrow reveal">Dúvidas</span>
+    <h2 class="sec-title reveal">Perguntas frequentes</h2>
+    <div class="faq" style="text-align:left">
+      <details><summary>Quanto tempo dura a extensão?</summary><p>Com os cuidados certos, a extensão dura cerca de 21 dias. Depois disso, é só fazer a manutenção pra repor os fios que caíram naturalmente.</p></details>
+      <details><summary>Estraga meus cílios naturais?</summary><p>Não, quando bem aplicada. A extensão é colada fio a fio, respeitando o peso e o tamanho que o seu cílio natural aguenta.</p></details>
+      <details><summary>Quanto tempo leva a aplicação?</summary><p>Em média de 1h30 a 2h30, dependendo do estilo escolhido. É só deitar e relaxar.</p></details>
+      <details><summary>Como faço pra agendar?</summary><p>Clica em qualquer botão de agendamento aqui na página: você cai direto no meu WhatsApp e a gente combina tudo por lá.</p></details>
+    </div>
+  </div>
+</section>
+
+<div class="cta reveal">
+  <span class="eyebrow">Agenda aberta</span>
+  <h2>Você merece se olhar no espelho e amar o que vê.</h2>
+  <p>Os horários são limitados pra que cada cliente receba atenção total. Garanta o seu antes que a semana feche.</p>
+  <a class="btn light" data-wa href="#">Garantir meu horário agora</a>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p class="logo" style="margin-bottom:8px">Ana Luz <span>Lash</span></p>
+    <p>Lash Designer · Varginha - MG</p>
+    <p style="margin-top:8px"><a href="https://instagram.com/analuz.lash" target="_blank" rel="noopener">@analuz.lash</a> · <a data-wa href="#">(35) 99162-5274</a></p>
+  </div>
+</footer>
+
+<a class="float" data-wa href="#" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.4 2.4 1.5.3.2.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.2 1.3Z"/></svg></a>
+
+<script>
+const wa="https://wa.me/5535991625274?text="+encodeURIComponent("Oi Ana! Vi seu site e quero agendar minha extensão de cílios ✨");
+document.querySelectorAll("[data-wa]").forEach(a=>{a.href=wa;a.target="_blank";a.rel="noopener"});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+const z=document.createElement("div");z.className="zoom";z.hidden=true;z.innerHTML="<img alt=''>";document.body.appendChild(z);
+z.onclick=()=>z.hidden=true;
+document.querySelectorAll(".prints img").forEach(i=>i.onclick=()=>{z.firstChild.src=i.src;z.hidden=false});
+</script>
+</body>
+</html>
